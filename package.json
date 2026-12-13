@@ -1,6 +1,6 @@
 {
   "name": "gomeme",
-  "packageManager": "pnpm@12.26.0",
+  "packageManager": "pnpm@12.29.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -12,7 +12,7 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "@imagemagick/magick-wasm": "^0.0.46",
+    "@imagemagick/magick-wasm": "^0.0.47",
     "@tanstack/react-router": "^1.170.4",
     "immutability-helper": "^3.1.1",
     "js-yaml": "^5.0.0",
